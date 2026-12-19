@@ -72,6 +72,7 @@ jobs:
           python main.py $DRY_FLAG $AI_FLAG --dashboard-url "$PAGES_URL"
 
       - name: Send Daily Creative Radar Email
+        continue-on-error: true
         if: github.event.inputs.dry_run != 'true'
         env:
           MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
@@ -165,7 +166,7 @@ jobs:
           lines.extend([
               "",
               "Open your dashboard:",
-              "https://phoolvino687-byte.github.io/CreativeIndustryRadarBot/",
+              "https://veendumnpa.github.io/CreativeIndustryRadarBot/",
           ])
           message.set_content("\n".join(lines))
 
