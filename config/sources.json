@@ -213,6 +213,6 @@
     "trust_level": "reputable",
     "enabled": true,
     "description": "Commercial photography contracts, lighting setups, client management, and freelance insights.",
-    "tags": ["photography", "freelance", "business", "lighting", "commercial"]
+    "tags": ["photography", "freelance", "business", "lighting", "commercial"]}, {"id": "onmanorama-entertainment", "name": "Onmanorama Entertainment", "category": "malayalam-kerala", "url": "https://www.onmanorama.com/entertainment.feeds.onmrss.xml", "homepage_url": "https://www.onmanorama.com/entertainment.html", "type": "rss", "trust_level": "reputable", "enabled": true, "description": "Malayalam cinema and entertainment news from Onmanorama (Malayala Manorama group), including IFFK coverage.", "tags": ["malayalam", "kerala", "filmmaking"]}, {"id": "mathrubhumi", "name": "Mathrubhumi", "category": "malayalam-kerala", "url": "https://www.mathrubhumi.com/rss", "homepage_url": "https://www.mathrubhumi.com/", "type": "rss", "trust_level": "reputable", "enabled": true, "description": "Malayalam news from Mathrubhumi, including Kerala film industry updates.", "tags": ["malayalam", "kerala", "filmmaking"]
   }
 ]
