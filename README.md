@@ -5,7 +5,7 @@
 
 ---
 
-## 🎯 Platform Overview
+<h2>Live dashboard</h2>https://veendumnpa.github.io/CreativeIndustryRadarBot/ - updates daily via GitHub Actions.<h2>🎯 Platform Overview</h2>
 
 **Creative Radar** is an autonomous intelligence pipeline designed for filmmakers, video editors, 3D artists, colorists, photographers, and graphic designers. It continuously scans verified RSS/Atom feeds, filters signal from noise, normalizes updates, prioritizes primary manufacturer release notes, generates structured 3-part intelligence summaries, and publishes:
 
