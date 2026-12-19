@@ -191,7 +191,7 @@
 
     try {
       const targetUrl = forceDemo ? 'data/demo_radar.json' : 'data/radar.json';
-      let response = await fetch(targetUrl);
+      let response = await fetch(targetUrl, { cache: 'no-store' });
       if (!response.ok && !forceDemo) {
         console.warn('Could not load data/radar.json, falling back to data/demo_radar.json');
         response = await fetch('data/demo_radar.json');
@@ -200,9 +200,9 @@
         throw new Error(`HTTP ${response.status}: Unable to load ${targetUrl}`);
       }
       const data = await response.json();
-      state.payloadMeta = data;
+      state.payloadMeta = data.meta || data;
       state.items = data.items || [];
-      initOverviewKPIs(data);
+      initOverviewKPIs(state.payloadMeta);
       if (elements.errorState) elements.errorState.classList.add('hidden');
       return true;
     } catch (err) {
