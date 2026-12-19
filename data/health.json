@@ -1,10 +1,10 @@
 {
-  "last_checked_at": "2026-10-28T16:39:49.713321+00:00",
+  "last_checked_at": "2026-12-19T09:52:19.583460+00:00",
   "total_sources_monitored": 18,
-  "healthy_sources": 18,
-  "failing_sources": 0,
+  "healthy_sources": 17,
+  "failing_sources": 1,
   "total_active_radar_items": 150,
-  "overall_system_status": "Operational",
+  "overall_system_status": "Degraded",
   "sources": [
     {
       "source_id": "adobe-cc-official",
@@ -12,11 +12,11 @@
       "category": "adobe",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvjgXvBlbQiydffZU7m1_aw",
       "status_code": 200,
-      "response_time_ms": 151.4,
+      "response_time_ms": 73.3,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:42.029975+00:00"
+      "last_checked_at": "2026-12-19T09:52:13.269096+00:00"
     },
     {
       "source_id": "cined-adobe",
@@ -24,11 +24,11 @@
       "category": "adobe",
       "url": "https://www.cined.com/category/software/adobe/feed/",
       "status_code": 200,
-      "response_time_ms": 902.2,
+      "response_time_ms": 737.0,
       "items_fetched": 0,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:42.932513+00:00"
+      "last_checked_at": "2026-12-19T09:52:14.006696+00:00"
     },
     {
       "source_id": "blackmagic-official",
@@ -36,11 +36,11 @@
       "category": "davinci-blackmagic",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCufB8sMVyP9JEScMjLz74YA",
       "status_code": 200,
-      "response_time_ms": 174.5,
+      "response_time_ms": 13.7,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:43.107696+00:00"
+      "last_checked_at": "2026-12-19T09:52:14.021679+00:00"
     },
     {
       "source_id": "cined-davinci",
@@ -48,11 +48,11 @@
       "category": "davinci-blackmagic",
       "url": "https://www.cined.com/category/software/davinci-resolve/feed/",
       "status_code": 200,
-      "response_time_ms": 1137.3,
+      "response_time_ms": 818.8,
       "items_fetched": 0,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:44.245264+00:00"
+      "last_checked_at": "2026-12-19T09:52:14.840968+00:00"
     },
     {
       "source_id": "cined-gear",
@@ -60,11 +60,11 @@
       "category": "cameras-lenses-firmware",
       "url": "https://www.cined.com/feed/",
       "status_code": 200,
-      "response_time_ms": 1086.1,
+      "response_time_ms": 855.2,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:45.334702+00:00"
+      "last_checked_at": "2026-12-19T09:52:15.703463+00:00"
     },
     {
       "source_id": "petapixel-news",
@@ -72,11 +72,11 @@
       "category": "cameras-lenses-firmware",
       "url": "https://petapixel.com/feed/",
       "status_code": 200,
-      "response_time_ms": 168.8,
+      "response_time_ms": 77.0,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:45.504382+00:00"
+      "last_checked_at": "2026-12-19T09:52:15.781915+00:00"
     },
     {
       "source_id": "sony-alpha-rumors",
@@ -84,11 +84,11 @@
       "category": "cameras-lenses-firmware",
       "url": "https://www.sonyalpharumors.com/feed/",
       "status_code": 200,
-      "response_time_ms": 151.3,
+      "response_time_ms": 920.9,
       "items_fetched": 7,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:45.656058+00:00"
+      "last_checked_at": "2026-12-19T09:52:16.703538+00:00"
     },
     {
       "source_id": "canon-rumors",
@@ -96,11 +96,11 @@
       "category": "cameras-lenses-firmware",
       "url": "https://www.canonrumors.com/feed/",
       "status_code": 200,
-      "response_time_ms": 818.7,
+      "response_time_ms": 546.6,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:46.477458+00:00"
+      "last_checked_at": "2026-12-19T09:52:17.251824+00:00"
     },
     {
       "source_id": "digital-camera-world",
@@ -108,23 +108,23 @@
       "category": "cameras-lenses-firmware",
       "url": "https://www.digitalcameraworld.com/feeds/all",
       "status_code": 200,
-      "response_time_ms": 326.8,
+      "response_time_ms": 136.4,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:46.837977+00:00"
+      "last_checked_at": "2026-12-19T09:52:17.773387+00:00"
     },
     {
       "source_id": "blender-official",
       "source_name": "Blender Official News",
       "category": "motion-vfx-blender",
       "url": "https://www.blender.org/news/feed/",
-      "status_code": 200,
-      "response_time_ms": 442.6,
+      "status_code": 403,
+      "response_time_ms": 45.8,
       "items_fetched": 0,
-      "is_healthy": true,
-      "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:47.282116+00:00"
+      "is_healthy": false,
+      "error_message": "HTTP 403 Forbidden",
+      "last_checked_at": "2026-12-19T09:52:17.819867+00:00"
     },
     {
       "source_id": "blendernation",
@@ -132,11 +132,11 @@
       "category": "motion-vfx-blender",
       "url": "https://www.blendernation.com/feed/",
       "status_code": 200,
-      "response_time_ms": 644.6,
+      "response_time_ms": 600.4,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:47.927201+00:00"
+      "last_checked_at": "2026-12-19T09:52:18.421153+00:00"
     },
     {
       "source_id": "creative-boom",
@@ -144,11 +144,11 @@
       "category": "design-fonts-plugins",
       "url": "https://www.creativeboom.com/feed/",
       "status_code": 200,
-      "response_time_ms": 508.0,
+      "response_time_ms": 351.4,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:48.436636+00:00"
+      "last_checked_at": "2026-12-19T09:52:18.775144+00:00"
     },
     {
       "source_id": "smashing-magazine",
@@ -156,11 +156,11 @@
       "category": "design-fonts-plugins",
       "url": "https://www.smashingmagazine.com/feed/",
       "status_code": 200,
-      "response_time_ms": 376.4,
+      "response_time_ms": 66.0,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:48.821937+00:00"
+      "last_checked_at": "2026-12-19T09:52:18.859694+00:00"
     },
     {
       "source_id": "openai-news",
@@ -168,11 +168,11 @@
       "category": "ai-tools-offers",
       "url": "https://openai.com/news/rss.xml",
       "status_code": 200,
-      "response_time_ms": 181.6,
+      "response_time_ms": 57.4,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:49.013698+00:00"
+      "last_checked_at": "2026-12-19T09:52:18.939378+00:00"
     },
     {
       "source_id": "huggingface-blog",
@@ -180,11 +180,11 @@
       "category": "ai-tools-offers",
       "url": "https://huggingface.co/blog/feed.xml",
       "status_code": 200,
-      "response_time_ms": 108.5,
+      "response_time_ms": 33.7,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:49.126550+00:00"
+      "last_checked_at": "2026-12-19T09:52:18.974893+00:00"
     },
     {
       "source_id": "google-ai-blog",
@@ -192,11 +192,11 @@
       "category": "ai-tools-offers",
       "url": "https://blog.google/technology/ai/rss/",
       "status_code": 200,
-      "response_time_ms": 272.8,
+      "response_time_ms": 286.3,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:49.399887+00:00"
+      "last_checked_at": "2026-12-19T09:52:19.262335+00:00"
     },
     {
       "source_id": "nofilmschool",
@@ -204,11 +204,11 @@
       "category": "photography-filmmaking-freelance",
       "url": "https://nofilmschool.com/rss.xml",
       "status_code": 200,
-      "response_time_ms": 129.6,
+      "response_time_ms": 62.0,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:49.530896+00:00"
+      "last_checked_at": "2026-12-19T09:52:19.327597+00:00"
     },
     {
       "source_id": "fstoppers",
@@ -216,11 +216,11 @@
       "category": "photography-filmmaking-freelance",
       "url": "https://fstoppers.com/feed",
       "status_code": 200,
-      "response_time_ms": 81.0,
+      "response_time_ms": 99.2,
       "items_fetched": 10,
       "is_healthy": true,
       "error_message": null,
-      "last_checked_at": "2026-10-28T16:39:49.612767+00:00"
+      "last_checked_at": "2026-12-19T09:52:19.428565+00:00"
     }
   ]
 }
